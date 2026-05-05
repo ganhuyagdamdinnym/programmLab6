@@ -70,7 +70,6 @@ public class Rules1Evaluator {
     }
 
   static String fmt(double v, String expr) {
-    // Оператор тусдаа байгаа эсэхийг шалгахын тулд хоосон зайтай хайх
     String[] boolOps = {" > ", " < ", " != ", " && ", " || "};
     
     boolean isBoolean = false;

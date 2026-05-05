@@ -21,8 +21,12 @@ class Tree:
     # def __repr__(self):
     #     return str(self.root)
 
-    def iterate_strings_in_all_nodes(self, node):
+    def iterate_strings_in_all_nodes(self, node, depth=0):
+        indent = "  " * depth
         for s in node.multi_strs_in_node:
-            yield s
+            yield f"{indent}{s}"
         for child in node.children:
-            yield from self.iterate_strings_in_all_nodes(child)
+            yield from self.iterate_strings_in_all_nodes(child, depth + 1)
+
+for s in t.iterate_strings_in_all_nodes(t.root):
+    print(s)

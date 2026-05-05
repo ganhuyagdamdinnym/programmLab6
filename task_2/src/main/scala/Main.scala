@@ -6,7 +6,7 @@ object Main {
     println("task3")
     println(filterGreaterThanBase(Array(5, 21, 17, 4, 10, 15), 12, Array.empty[Int]).mkString(", "))
     println(isDaffodil(200, 0))
-    println(isDaffodil(153, 0))
+    // println(isDaffodil(153, 0))
     println(countLetters("aadabcbbbcc", Map.empty[Char, Int]))
   }
 
@@ -33,7 +33,7 @@ object Main {
   }
 
   def isDaffodil(n: Int, sum: Int): Boolean = {
-    // require(n >= 0 && n < 1000)
+    require(n >= 0 && n < 1000)
     if (n == 0) sum == 0
     else isDaffodilHelper(n, n, 0)
   }
